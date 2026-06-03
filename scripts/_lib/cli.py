@@ -38,6 +38,8 @@ import os
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # Make repo root importable. Tools are invoked as `scripts/odysseus-foo`
 # from any cwd; we want `from core.database import ...` to work.
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
